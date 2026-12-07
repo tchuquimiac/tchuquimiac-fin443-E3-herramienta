@@ -1,0 +1,9 @@
+# Datos del curso: no se suben
+base_E3/
+datos/
+*.zip
+# Salidas
+salida*/
+__pycache__/
+*.pyc
+.Rhistory
