@@ -17,6 +17,8 @@ Con un solo comando, la herramienta toma los archivos crudos de un mercado (dos 
 Basta con Python 3.9 o más nuevo, con `numpy` y `pandas`. No usa scipy ni R.
 
 ```
+git clone https://github.com/tchuquimiac/tchuquimiac-fin443-E3-herramienta.git
+cd tchuquimiac-fin443-E3-herramienta
 pip install -r requirements.txt
 ```
 
